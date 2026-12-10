@@ -1,4 +1,4 @@
-﻿# Peripheral Driver Design Notes
+# Peripheral Driver Design Notes
 
 A reusable driver should expose a clear interface and hide hardware-specific details where practical.
 
@@ -13,7 +13,7 @@ A reusable driver should expose a clear interface and hide hardware-specific det
 - Provide deinitialisation or recovery where appropriate.
 
 ## Suggested layering
-Application â†’ service/protocol â†’ peripheral driver â†’ HAL/register layer â†’ MCU peripheral.
+Application → service/protocol → peripheral driver → HAL/register layer → MCU peripheral.
 
 Keep application logic independent from register details where possible. Avoid mixing protocol parsing, GPIO configuration and product behaviour into one large source file.
 

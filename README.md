@@ -1,8 +1,8 @@
-﻿# Embedded Firmware Lab
+# Embedded Firmware Lab
 
 A practical firmware engineering laboratory for microcontroller architecture, bare-metal Embedded C, peripheral drivers, communication interfaces, RTOS concepts, debugging and board bring-up.
 
-**Learning loop:** Read the datasheet â†’ understand the hardware â†’ implement â†’ build â†’ test â†’ measure â†’ debug â†’ document â†’ revise.
+**Learning loop:** Read the datasheet → understand the hardware → implement → build → test → measure → debug → document → revise.
 
 ## Start here
 1. Read [the learning path](docs/LEARNING-PATH.md).
@@ -28,16 +28,16 @@ A practical firmware engineering laboratory for microcontroller architecture, ba
 Start with hardware you can reliably access. Your ESP32 experience is useful for GPIO, ADC, PWM and connectivity. Add an STM32 Cortex-M board for deeper register-level, interrupt, timer and HAL practice. Do not assume different MCU variants share pinouts or peripheral capabilities.
 
 ## Repository map
-- `01-mcu-architecture/` â€” core, memory, clocks, reset and boot.
-- `02-bare-metal/` â€” GPIO, timers, interrupts and state machines.
-- `03-peripheral-drivers/` â€” ADC, PWM, UART, SPI and I2C.
-- `04-communication-protocols/` â€” CAN, RS-485 and Modbus.
-- `05-hal-and-bsp/` â€” driver layers and board configuration.
-- `06-rtos/` â€” tasks, queues, synchronization and timing.
-- `07-debugging/` â€” GDB, SWD/JTAG and instrument notes.
-- `08-board-bringup/` â€” first-power-on and validation records.
-- `09-mini-projects/` â€” integrated firmware projects.
-- `docs/`, `templates/`, `tests/` â€” references and repeatable records.
+- `01-mcu-architecture/` — core, memory, clocks, reset and boot.
+- `02-bare-metal/` — GPIO, timers, interrupts and state machines.
+- `03-peripheral-drivers/` — ADC, PWM, UART, SPI and I2C.
+- `04-communication-protocols/` — CAN, RS-485 and Modbus.
+- `05-hal-and-bsp/` — driver layers and board configuration.
+- `06-rtos/` — tasks, queues, synchronization and timing.
+- `07-debugging/` — GDB, SWD/JTAG and instrument notes.
+- `08-board-bringup/` — first-power-on and validation records.
+- `09-mini-projects/` — integrated firmware projects.
+- `docs/`, `templates/`, `tests/` — references and repeatable records.
 
 ## Definition of done
 A firmware exercise is complete only when the exact target and toolchain are recorded, relevant documentation is cited, code builds, normal and failure cases are tested, hardware observations are recorded where applicable, and limitations are stated. A host simulation is not evidence of a physical hardware test.

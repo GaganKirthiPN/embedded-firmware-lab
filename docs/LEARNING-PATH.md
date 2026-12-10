@@ -1,8 +1,8 @@
-﻿# Embedded Firmware Learning Path
+# Embedded Firmware Learning Path
 
 Learn in sequence and consult the exact reference manual for your selected MCU.
 
-## Stage 1 â€” MCU and hardware foundations
+## Stage 1 — MCU and hardware foundations
 - CPU/core, registers, buses and memory map.
 - Flash, SRAM, stack, heap and memory-mapped peripherals.
 - Clock tree, reset sources, boot modes and startup sequence.
@@ -11,7 +11,7 @@ Learn in sequence and consult the exact reference manual for your selected MCU.
 
 **Practice:** Identify your MCU, find its datasheet/reference manual, locate GPIO and clock sections, and document one pin's alternate functions and electrical limits.
 
-## Stage 2 â€” Bare-metal Embedded C
+## Stage 2 — Bare-metal Embedded C
 - Fixed-width integer types and register masks.
 - `volatile` for observable memory-mapped access, and its limitations.
 - Superloop architecture and cooperative state machines.
@@ -20,7 +20,7 @@ Learn in sequence and consult the exact reference manual for your selected MCU.
 
 **Practice:** Write a host-side register simulator, then port a simple GPIO example using vendor-documented register definitions.
 
-## Stage 3 â€” GPIO, timers and interrupts
+## Stage 3 — GPIO, timers and interrupts
 - Input/output configuration, pull-up/down and alternate functions.
 - Polling versus interrupts.
 - Timer counters, prescalers, auto-reload and compare/capture.
@@ -29,7 +29,7 @@ Learn in sequence and consult the exact reference manual for your selected MCU.
 
 **Practice:** Button-to-LED event, periodic timer event and measured interrupt-response exercise.
 
-## Stage 4 â€” ADC, PWM and watchdog
+## Stage 4 — ADC, PWM and watchdog
 - ADC resolution, reference voltage, sampling time and quantisation.
 - Sensor scaling, calibration and noise.
 - PWM frequency, duty cycle and timer channels.
@@ -38,7 +38,7 @@ Learn in sequence and consult the exact reference manual for your selected MCU.
 
 **Practice:** Safely sample a low-voltage sensor, convert raw counts using documented calibration, and drive an appropriate low-voltage load through a correctly rated interface.
 
-## Stage 5 â€” Serial and peripheral buses
+## Stage 5 — Serial and peripheral buses
 - UART framing, baud rate, parity, stop bits and buffering.
 - SPI mode, clock polarity/phase, chip select and timing.
 - I2C addressing, ACK/NACK, pull-ups and bus recovery.
@@ -47,7 +47,7 @@ Learn in sequence and consult the exact reference manual for your selected MCU.
 
 **Practice:** Implement or inspect one interface at a time. Record bus captures when suitable instruments are available.
 
-## Stage 6 â€” CAN and industrial connectivity
+## Stage 6 — CAN and industrial connectivity
 - CAN identifiers, arbitration, data frames and error handling.
 - RS-485 electrical layer and half/full duplex.
 - Modbus RTU framing, addressing, CRC and timing.
@@ -55,7 +55,7 @@ Learn in sequence and consult the exact reference manual for your selected MCU.
 
 **Practice:** Begin with host-side frame parsers and simulators before physical transceiver tests.
 
-## Stage 7 â€” HAL, drivers and BSP
+## Stage 7 — HAL, drivers and BSP
 - Application, service, driver, HAL and hardware layers.
 - Driver APIs, initialisation, read/write and error handling.
 - Board pin maps, clock setup and peripheral configuration.
@@ -64,7 +64,7 @@ Learn in sequence and consult the exact reference manual for your selected MCU.
 
 **Practice:** Document one driver API and test its logic on host where possible; then validate on target hardware.
 
-## Stage 8 â€” RTOS fundamentals
+## Stage 8 — RTOS fundamentals
 - Tasks/threads, scheduling and priorities.
 - Queues, semaphores, mutexes, event flags and software timers.
 - ISR-to-task communication.
@@ -73,7 +73,7 @@ Learn in sequence and consult the exact reference manual for your selected MCU.
 
 **Practice:** Build sensor-acquisition and telemetry tasks. Measure timing rather than assuming task period equals execution timing.
 
-## Stage 9 â€” Debugging and validation
+## Stage 9 — Debugging and validation
 - Compiler warnings, map files and build configurations.
 - GDB breakpoints, stepping, watchpoints and call stacks.
 - SWD/JTAG concepts and target connection.
